@@ -26,6 +26,20 @@ Then open `http://localhost:8000`. Stop the server with Ctrl+C.
 
 The guide uses predefined résumé content and the browser's speech engine. It does not call an external AI service.
 
+## Screenshots
+
+### Developer profile · Dark mode
+
+![Developer profile card in dark mode](screenshots/profile-dark.png)
+
+### Backend experience
+
+![Résumé section showing backend engineering experience](screenshots/experience.png)
+
+### AI profile guide
+
+![Narrated profile guide with progress, subtitles and voice controls](screenshots/profile-guide.png)
+
 ## Tests
 
 With Node.js 18 or newer installed, run:
